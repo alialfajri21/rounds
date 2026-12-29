@@ -1,0 +1,12 @@
+# The book: copyrighted, stays on this computer
+content/book/
+assets/book/
+assets/plates/
+*.pdf
+
+PRODUCT.md
+removed-3d/
+.claude/
+.impeccable/
+Thumbs.db
+desktop.ini
