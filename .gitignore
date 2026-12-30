@@ -1,10 +1,7 @@
-# The book: copyrighted, stays on this computer
-content/book/
-assets/book/
-assets/plates/
-*.pdf
-
+# Only on this computer
+content/book/local.js
 PRODUCT.md
+*.pdf
 removed-3d/
 .claude/
 .impeccable/
